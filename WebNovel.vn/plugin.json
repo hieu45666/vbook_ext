@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "WebNovel.vn",
+    "author": "HieuDM",
+    "version": 1,
+    "source": "https://webnovel.vn",
+    "regexp": "(www.)?webnovel\\.vn/[a-zA-Z0-9-]+/?$",
+    "description": "Đọc truyện chữ bản quyền trên Webnovel.vn",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "search": "search.js"
+  }
+}
