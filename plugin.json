@@ -113,6 +113,17 @@
         "description": "Đọc truyện trên trang Inkitt.com",
         "type": "novel",
         "locale": "en_US"
+      },
+{
+        "name": "WebNovel.vn",
+        "author": "HieuDM",
+        "path": "https://raw.githubusercontent.com/hieu45666/vbook_ext/main/WebNovel.vn/plugin.zip",
+        "version": 1,
+        "source": "https://inkitt.com",
+        "icon": "https://raw.githubusercontent.com/hieu45666/vbook_ext/main/WebNovel.vn/icon.png",
+        "description": "Đọc truyện trên trang WebNovel.vn",
+        "type": "novel",
+        "locale": "vi_VN"
       }
     ]
 }
